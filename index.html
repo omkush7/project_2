@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FlavourHub Restaurant</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff8e6;
+    }
+
+    header {
+        background: #d35400;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    nav {
+        background: #f5c97b;
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: #8e3b00;
+        font-weight: bold;
+        text-decoration: none;
+        margin: 0 15px;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    section {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #f4d49b;
+        margin-bottom: 40px;
+    }
+
+    h2 {
+        color: #8e3b00;
+        margin-top: 0;
+    }
+
+    /* MENU STYLES */
+    .menu-item {
+        border-bottom: 1px solid #f4d49b;
+        padding: 10px 0;
+    }
+
+    .menu-item:last-child {
+        border-bottom: none;
+    }
+
+    .price {
+        float: right;
+        font-weight: bold;
+        color: #b84c00;
+    }
+
+    /* RESERVATION FORM */
+    form label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    form input, form select, form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 4px;
+        border: 1px solid #f4d49b;
+    }
+
+    form button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: #d35400;
+        color: white;
+        border-radius: 4px;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    form button:hover {
+        background: #8e3b00;
+    }
+
+    /* REVIEWS */
+    .review {
+        background: #fde2b3;
+        padding: 12px;
+        border-left: 4px solid #d35400;
+        border-radius: 6px;
+        margin-bottom: 10px;
+    }
+
+    footer {
+        background: #d35400;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>FlavourHub Restaurant</h1>
+    <p>Where Taste Meets Perfection 🍽️😋</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#menu">Menu</a>
+    <a href="#reservation">Reservation</a>
+    <a href="#reviews">Reviews</a>
+</nav>
+
+<main>
+
+<!-- MENU SECTION -->
+<section id="menu">
+    <h2>🍕 Our Menu</h2>
+
+    <div class="menu-item">
+        <strong>Margherita Pizza</strong>
+        <span class="price">₹250</span>
+        <p>Classic Italian pizza with basil & mozzarella.</p>
+    </div>
+
+    <div class="menu-item">
+        <strong>Paneer Tikka</strong>
+        <span class="price">₹180</span>
+        <p>Spicy grilled paneer served with mint chutney.</p>
+    </div>
+
+    <div class="menu-item">
+        <strong>Veg Biryani</strong>
+        <span class="price">₹220</span>
+        <p>Traditional aromatic rice with vegetables.</p>
+    </div>
+
+    <div class="menu-item">
+        <strong>Cold Coffee</strong>
+        <span class="price">₹120</span>
+        <p>Refreshing chilled coffee with ice-cream.</p>
+    </div>
+</section>
+
+<!-- RESERVATION SECTION -->
+<section id="reservation">
+    <h2>📅 Online Reservation</h2>
+    <p>Reserve your table easily by filling the form.</p>
+
+    <form>
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="name@example.com" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+        <label>Number of Guests</label>
+        <select required>
+            <option value="">-- Select --</option>
+            <option>1-2 Guests</option>
+            <option>3-5 Guests</option>
+            <option>6-10 Guests</option>
+            <option>More than 10</option>
+        </select>
+
+        <label>Date & Time</label>
+        <input type="datetime-local" required>
+
+        <label>Message (Optional)</label>
+        <textarea rows="3" placeholder="Special request, occasion, etc..."></textarea>
+
+        <button type="submit">Reserve Now</button>
+    </form>
+
+    <p style="font-size: 12px; color: #555;">*This form is for demo purposes only.</p>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section id="reviews">
+    <h2>⭐ Customer Reviews</h2>
+
+    <div class="review">
+        "Amazing taste and great ambiance! Perfect for family dinners."
+        <br><strong>- Priya Sharma</strong>
+    </div>
+
+    <div class="review">
+        "Best pizza in town! Must try their cold coffee too 😋"
+        <br><strong>- Abhishek Verma</strong>
+    </div>
+
+    <div class="review">
+        "Loved their paneer tikka... spicy and delicious!"
+        <br><strong>- Nisha Singh</strong>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 FlavourHub Restaurant | Student Project | Taste the Joy 🍽️🔥
+</footer>
+
+</body>
+</html>
